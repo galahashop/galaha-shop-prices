@@ -12,7 +12,10 @@
       "price_rs": 260,
       "price_per_kg": 260,
       "available": true,
-      "photo_url": ""
+      "photo_url": "",
+      "stock_qty": 25,
+      "stock_unit": "kg",
+      "low_stock_threshold": 5
     },
     {
       "item_en": "Red dhal",
@@ -22,7 +25,10 @@
       "price_rs": 340,
       "price_per_kg": 680,
       "available": true,
-      "photo_url": ""
+      "photo_url": "",
+      "stock_qty": 10,
+      "stock_unit": "kg",
+      "low_stock_threshold": 2
     },
     {
       "item_en": "Sugar",
@@ -32,7 +38,10 @@
       "price_rs": 290,
       "price_per_kg": 290,
       "available": true,
-      "photo_url": ""
+      "photo_url": "",
+      "stock_qty": 15,
+      "stock_unit": "kg",
+      "low_stock_threshold": 3
     },
     {
       "item_en": "Tea leaves",
@@ -42,7 +51,10 @@
       "price_rs": 450,
       "price_per_kg": 2250,
       "available": true,
-      "photo_url": ""
+      "photo_url": "",
+      "stock_qty": 5,
+      "stock_unit": "kg",
+      "low_stock_threshold": 1
     },
     {
       "item_en": "Milk powder",
@@ -51,7 +63,10 @@
       "unit": "400 g packet",
       "price_rs": 1150,
       "available": true,
-      "photo_url": ""
+      "photo_url": "",
+      "stock_qty": 12,
+      "stock_unit": "packets",
+      "low_stock_threshold": 3
     },
     {
       "item_en": "Eggs",
@@ -60,7 +75,10 @@
       "unit": "Pack of 6",
       "price_rs": 360,
       "available": true,
-      "photo_url": ""
+      "photo_url": "",
+      "stock_qty": 10,
+      "stock_unit": "packs",
+      "low_stock_threshold": 3
     },
     {
       "item_en": "Bread loaf",
@@ -69,7 +87,10 @@
       "unit": "1 loaf",
       "price_rs": 180,
       "available": true,
-      "photo_url": ""
+      "photo_url": "",
+      "stock_qty": 15,
+      "stock_unit": "loaves",
+      "low_stock_threshold": 4
     },
     {
       "item_en": "Bananas",
@@ -79,7 +100,10 @@
       "price_rs": 300,
       "price_per_kg": 300,
       "available": true,
-      "photo_url": ""
+      "photo_url": "",
+      "stock_qty": 8,
+      "stock_unit": "kg",
+      "low_stock_threshold": 2
     },
     {
       "item_en": "Milk tea",
@@ -88,7 +112,10 @@
       "unit": "Hot cup",
       "price_rs": 120,
       "available": true,
-      "photo_url": ""
+      "photo_url": "",
+      "stock_qty": null,
+      "stock_unit": "always available",
+      "low_stock_threshold": null
     },
     {
       "item_en": "Plain tea",
@@ -97,7 +124,10 @@
       "unit": "Hot cup",
       "price_rs": 80,
       "available": true,
-      "photo_url": ""
+      "photo_url": "",
+      "stock_qty": null,
+      "stock_unit": "always available",
+      "low_stock_threshold": null
     },
     {
       "item_en": "Coffee",
@@ -106,7 +136,10 @@
       "unit": "Hot cup",
       "price_rs": 150,
       "available": true,
-      "photo_url": ""
+      "photo_url": "",
+      "stock_qty": null,
+      "stock_unit": "always available",
+      "low_stock_threshold": null
     },
     {
       "item_en": "Pol roti",
@@ -115,7 +148,10 @@
       "unit": "2 pieces",
       "price_rs": 200,
       "available": true,
-      "photo_url": ""
+      "photo_url": "",
+      "stock_qty": null,
+      "stock_unit": "always available",
+      "low_stock_threshold": null
     },
     {
       "item_en": "Omelette sandwich",
@@ -124,7 +160,10 @@
       "unit": "1 sandwich",
       "price_rs": 350,
       "available": true,
-      "photo_url": ""
+      "photo_url": "",
+      "stock_qty": null,
+      "stock_unit": "always available",
+      "low_stock_threshold": null
     },
     {
       "item_en": "Boiled egg",
@@ -133,7 +172,10 @@
       "unit": "1 egg",
       "price_rs": 100,
       "available": true,
-      "photo_url": ""
+      "photo_url": "",
+      "stock_qty": null,
+      "stock_unit": "always available",
+      "low_stock_threshold": null
     },
     {
       "item_en": "Bakery bun",
@@ -142,7 +184,10 @@
       "unit": "1 bun",
       "price_rs": 120,
       "available": true,
-      "photo_url": ""
+      "photo_url": "",
+      "stock_qty": 20,
+      "stock_unit": "pieces",
+      "low_stock_threshold": 5
     },
     {
       "item_en": "Short eats",
@@ -151,7 +196,10 @@
       "unit": "1 piece",
       "price_rs": 150,
       "available": true,
-      "photo_url": ""
+      "photo_url": "",
+      "stock_qty": 20,
+      "stock_unit": "pieces",
+      "low_stock_threshold": 5
     },
     {
       "item_en": "Water bottle",
@@ -160,7 +208,10 @@
       "unit": "1 litre",
       "price_rs": 160,
       "available": true,
-      "photo_url": ""
+      "photo_url": "",
+      "stock_qty": 24,
+      "stock_unit": "bottles",
+      "low_stock_threshold": 6
     },
     {
       "item_en": "Biscuits",
@@ -169,7 +220,10 @@
       "unit": "1 packet",
       "price_rs": 150,
       "available": true,
-      "photo_url": ""
+      "photo_url": "",
+      "stock_qty": 30,
+      "stock_unit": "packets",
+      "low_stock_threshold": 6
     },
     {
       "item_en": "Soap",
@@ -178,7 +232,10 @@
       "unit": "1 bar",
       "price_rs": 180,
       "available": true,
-      "photo_url": ""
+      "photo_url": "",
+      "stock_qty": 20,
+      "stock_unit": "bars",
+      "low_stock_threshold": 5
     },
     {
       "item_en": "Washing powder",
@@ -187,7 +244,10 @@
       "unit": "500 g packet",
       "price_rs": 420,
       "available": true,
-      "photo_url": ""
+      "photo_url": "",
+      "stock_qty": 10,
+      "stock_unit": "packets",
+      "low_stock_threshold": 3
     },
     {
       "item_en": "Toothpaste",
@@ -196,7 +256,12 @@
       "unit": "1 tube",
       "price_rs": 320,
       "available": true,
-      "photo_url": ""
+      "photo_url": "",
+      "stock_qty": 12,
+      "stock_unit": "tubes",
+      "low_stock_threshold": 3
     }
-  ]
+  ],
+  "sample_stock": true,
+  "stock_note": "Sample stock - replace with real counted stock. stock_qty null = always available (cafe)."
 }
