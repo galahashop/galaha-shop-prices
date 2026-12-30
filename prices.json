@@ -1,0 +1,202 @@
+{
+  "shop": "Galaha Shop",
+  "currency": "Rs",
+  "sample_prices": true,
+  "updated": "2026-12-30",
+  "items": [
+    {
+      "item_en": "Rice",
+      "item_si": "හාල්",
+      "category": "Grocery",
+      "unit": "1 kg",
+      "price_rs": 260,
+      "price_per_kg": 260,
+      "available": true,
+      "photo_url": ""
+    },
+    {
+      "item_en": "Red dhal",
+      "item_si": "රතු පරිප්පු",
+      "category": "Grocery",
+      "unit": "500 g",
+      "price_rs": 340,
+      "price_per_kg": 680,
+      "available": true,
+      "photo_url": ""
+    },
+    {
+      "item_en": "Sugar",
+      "item_si": "සීනි",
+      "category": "Grocery",
+      "unit": "1 kg",
+      "price_rs": 290,
+      "price_per_kg": 290,
+      "available": true,
+      "photo_url": ""
+    },
+    {
+      "item_en": "Tea leaves",
+      "item_si": "තේ කොළ",
+      "category": "Grocery",
+      "unit": "200 g packet",
+      "price_rs": 450,
+      "price_per_kg": 2250,
+      "available": true,
+      "photo_url": ""
+    },
+    {
+      "item_en": "Milk powder",
+      "item_si": "කිරි පිටි",
+      "category": "Grocery",
+      "unit": "400 g packet",
+      "price_rs": 1150,
+      "available": true,
+      "photo_url": ""
+    },
+    {
+      "item_en": "Eggs",
+      "item_si": "බිත්තර",
+      "category": "Grocery",
+      "unit": "Pack of 6",
+      "price_rs": 360,
+      "available": true,
+      "photo_url": ""
+    },
+    {
+      "item_en": "Bread loaf",
+      "item_si": "පාන් ගෙඩිය",
+      "category": "Grocery",
+      "unit": "1 loaf",
+      "price_rs": 180,
+      "available": true,
+      "photo_url": ""
+    },
+    {
+      "item_en": "Bananas",
+      "item_si": "කෙසෙල්",
+      "category": "Grocery",
+      "unit": "1 kg",
+      "price_rs": 300,
+      "price_per_kg": 300,
+      "available": true,
+      "photo_url": ""
+    },
+    {
+      "item_en": "Milk tea",
+      "item_si": "කිරි තේ",
+      "category": "Café",
+      "unit": "Hot cup",
+      "price_rs": 120,
+      "available": true,
+      "photo_url": ""
+    },
+    {
+      "item_en": "Plain tea",
+      "item_si": "කහට",
+      "category": "Café",
+      "unit": "Hot cup",
+      "price_rs": 80,
+      "available": true,
+      "photo_url": ""
+    },
+    {
+      "item_en": "Coffee",
+      "item_si": "කෝපි",
+      "category": "Café",
+      "unit": "Hot cup",
+      "price_rs": 150,
+      "available": true,
+      "photo_url": ""
+    },
+    {
+      "item_en": "Pol roti",
+      "item_si": "පොල් රොටි",
+      "category": "Café",
+      "unit": "2 pieces",
+      "price_rs": 200,
+      "available": true,
+      "photo_url": ""
+    },
+    {
+      "item_en": "Omelette sandwich",
+      "item_si": "ඔම්ලට් සැන්ඩ්විච්",
+      "category": "Café",
+      "unit": "1 sandwich",
+      "price_rs": 350,
+      "available": true,
+      "photo_url": ""
+    },
+    {
+      "item_en": "Boiled egg",
+      "item_si": "තම්බපු බිත්තරය",
+      "category": "Café",
+      "unit": "1 egg",
+      "price_rs": 100,
+      "available": true,
+      "photo_url": ""
+    },
+    {
+      "item_en": "Bakery bun",
+      "item_si": "බේකරි බනිස්",
+      "category": "Snacks",
+      "unit": "1 bun",
+      "price_rs": 120,
+      "available": true,
+      "photo_url": ""
+    },
+    {
+      "item_en": "Short eats",
+      "item_si": "කෙටි කෑම",
+      "category": "Snacks",
+      "unit": "1 piece",
+      "price_rs": 150,
+      "available": true,
+      "photo_url": ""
+    },
+    {
+      "item_en": "Water bottle",
+      "item_si": "වතුර බෝතලය",
+      "category": "Snacks",
+      "unit": "1 litre",
+      "price_rs": 160,
+      "available": true,
+      "photo_url": ""
+    },
+    {
+      "item_en": "Biscuits",
+      "item_si": "බිස්කට්",
+      "category": "Snacks",
+      "unit": "1 packet",
+      "price_rs": 150,
+      "available": true,
+      "photo_url": ""
+    },
+    {
+      "item_en": "Soap",
+      "item_si": "සබන්",
+      "category": "Household",
+      "unit": "1 bar",
+      "price_rs": 180,
+      "available": true,
+      "photo_url": ""
+    },
+    {
+      "item_en": "Washing powder",
+      "item_si": "රෙදි සෝදන කුඩු",
+      "category": "Household",
+      "unit": "500 g packet",
+      "price_rs": 420,
+      "available": true,
+      "photo_url": ""
+    },
+    {
+      "item_en": "Toothpaste",
+      "item_si": "දත් බෙහෙත්",
+      "category": "Household",
+      "unit": "1 tube",
+      "price_rs": 320,
+      "available": true,
+      "photo_url": ""
+    }
+  ]
+}
