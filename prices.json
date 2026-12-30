@@ -260,8 +260,32 @@
       "stock_qty": 12,
       "stock_unit": "tubes",
       "low_stock_threshold": 3
+    },
+    {
+      "item_en": "Mystery Pack",
+      "item_si": "අභිරහස් පැකේජය",
+      "category": "Snacks",
+      "unit": "1 pack",
+      "price_rs": 250,
+      "available": true,
+      "photo_url": "",
+      "stock_qty": 5,
+      "stock_unit": "packs",
+      "low_stock_threshold": 2,
+      "note_si": "වැසීමට පෙර ලබාගන්න",
+      "note_en": "Pickup before closing"
     }
   ],
   "sample_stock": true,
-  "stock_note": "Sample stock - replace with real counted stock. stock_qty null = always available (cafe)."
+  "stock_note": "Sample stock - replace with real counted stock. stock_qty null = always available (cafe).",
+  "offer": {
+    "title_si": "අද විශේෂ දීමනාව",
+    "title_en": "Today's Special Offer",
+    "description_si": "කිරි තේ එකක් ගන්න, තව එකක් නොමිලේ!",
+    "description_en": "Buy one milk tea, get one free!",
+    "valid_date": "2026-12-31",
+    "bogo_item_en": "Milk tea",
+    "bogo_buy": 1,
+    "bogo_get": 1
+  }
 }
