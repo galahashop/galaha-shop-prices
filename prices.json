@@ -15,7 +15,8 @@
       "photo_url": "",
       "stock_qty": 25,
       "stock_unit": "kg",
-      "low_stock_threshold": 5
+      "low_stock_threshold": 5,
+      "fulfilment": "in_shop"
     },
     {
       "item_en": "Red dhal",
@@ -28,7 +29,8 @@
       "photo_url": "",
       "stock_qty": 10,
       "stock_unit": "kg",
-      "low_stock_threshold": 2
+      "low_stock_threshold": 2,
+      "fulfilment": "in_shop"
     },
     {
       "item_en": "Sugar",
@@ -41,7 +43,8 @@
       "photo_url": "",
       "stock_qty": 15,
       "stock_unit": "kg",
-      "low_stock_threshold": 3
+      "low_stock_threshold": 3,
+      "fulfilment": "in_shop"
     },
     {
       "item_en": "Tea leaves",
@@ -54,7 +57,10 @@
       "photo_url": "",
       "stock_qty": 5,
       "stock_unit": "kg",
-      "low_stock_threshold": 1
+      "low_stock_threshold": 1,
+      "fulfilment": "distributor",
+      "note_si": "අද ඇණවුම් කරන්න — බෙදාහැරීමේ වේලාවට ලැබේ. ගෙවීම තහවුරු කළ පසු ඇණවුම සකසයි.",
+      "note_en": "Order today — arrives in delivery window. Payment confirmed first."
     },
     {
       "item_en": "Milk powder",
@@ -66,7 +72,10 @@
       "photo_url": "",
       "stock_qty": 12,
       "stock_unit": "packets",
-      "low_stock_threshold": 3
+      "low_stock_threshold": 3,
+      "fulfilment": "distributor",
+      "note_si": "අද ඇණවුම් කරන්න — බෙදාහැරීමේ වේලාවට ලැබේ. ගෙවීම තහවුරු කළ පසු ඇණවුම සකසයි.",
+      "note_en": "Order today — arrives in delivery window. Payment confirmed first."
     },
     {
       "item_en": "Eggs",
@@ -78,7 +87,8 @@
       "photo_url": "",
       "stock_qty": 10,
       "stock_unit": "packs",
-      "low_stock_threshold": 3
+      "low_stock_threshold": 3,
+      "fulfilment": "in_shop"
     },
     {
       "item_en": "Bread loaf",
@@ -90,7 +100,8 @@
       "photo_url": "",
       "stock_qty": 15,
       "stock_unit": "loaves",
-      "low_stock_threshold": 4
+      "low_stock_threshold": 4,
+      "fulfilment": "in_shop"
     },
     {
       "item_en": "Bananas",
@@ -103,7 +114,8 @@
       "photo_url": "",
       "stock_qty": 8,
       "stock_unit": "kg",
-      "low_stock_threshold": 2
+      "low_stock_threshold": 2,
+      "fulfilment": "in_shop"
     },
     {
       "item_en": "Milk tea",
@@ -115,7 +127,8 @@
       "photo_url": "",
       "stock_qty": null,
       "stock_unit": "always available",
-      "low_stock_threshold": null
+      "low_stock_threshold": null,
+      "fulfilment": "in_shop"
     },
     {
       "item_en": "Plain tea",
@@ -127,7 +140,8 @@
       "photo_url": "",
       "stock_qty": null,
       "stock_unit": "always available",
-      "low_stock_threshold": null
+      "low_stock_threshold": null,
+      "fulfilment": "in_shop"
     },
     {
       "item_en": "Coffee",
@@ -139,7 +153,8 @@
       "photo_url": "",
       "stock_qty": null,
       "stock_unit": "always available",
-      "low_stock_threshold": null
+      "low_stock_threshold": null,
+      "fulfilment": "in_shop"
     },
     {
       "item_en": "Pol roti",
@@ -151,7 +166,8 @@
       "photo_url": "",
       "stock_qty": null,
       "stock_unit": "always available",
-      "low_stock_threshold": null
+      "low_stock_threshold": null,
+      "fulfilment": "in_shop"
     },
     {
       "item_en": "Omelette sandwich",
@@ -163,7 +179,8 @@
       "photo_url": "",
       "stock_qty": null,
       "stock_unit": "always available",
-      "low_stock_threshold": null
+      "low_stock_threshold": null,
+      "fulfilment": "in_shop"
     },
     {
       "item_en": "Boiled egg",
@@ -175,7 +192,8 @@
       "photo_url": "",
       "stock_qty": null,
       "stock_unit": "always available",
-      "low_stock_threshold": null
+      "low_stock_threshold": null,
+      "fulfilment": "in_shop"
     },
     {
       "item_en": "Bakery bun",
@@ -187,7 +205,8 @@
       "photo_url": "",
       "stock_qty": 20,
       "stock_unit": "pieces",
-      "low_stock_threshold": 5
+      "low_stock_threshold": 5,
+      "fulfilment": "in_shop"
     },
     {
       "item_en": "Short eats",
@@ -199,7 +218,8 @@
       "photo_url": "",
       "stock_qty": 20,
       "stock_unit": "pieces",
-      "low_stock_threshold": 5
+      "low_stock_threshold": 5,
+      "fulfilment": "in_shop"
     },
     {
       "item_en": "Water bottle",
@@ -211,7 +231,8 @@
       "photo_url": "",
       "stock_qty": 24,
       "stock_unit": "bottles",
-      "low_stock_threshold": 6
+      "low_stock_threshold": 6,
+      "fulfilment": "in_shop"
     },
     {
       "item_en": "Biscuits",
@@ -223,7 +244,8 @@
       "photo_url": "",
       "stock_qty": 30,
       "stock_unit": "packets",
-      "low_stock_threshold": 6
+      "low_stock_threshold": 6,
+      "fulfilment": "in_shop"
     },
     {
       "item_en": "Soap",
@@ -235,7 +257,10 @@
       "photo_url": "",
       "stock_qty": 20,
       "stock_unit": "bars",
-      "low_stock_threshold": 5
+      "low_stock_threshold": 5,
+      "fulfilment": "distributor",
+      "note_si": "අද ඇණවුම් කරන්න — බෙදාහැරීමේ වේලාවට ලැබේ. ගෙවීම තහවුරු කළ පසු ඇණවුම සකසයි.",
+      "note_en": "Order today — arrives in delivery window. Payment confirmed first."
     },
     {
       "item_en": "Washing powder",
@@ -247,7 +272,10 @@
       "photo_url": "",
       "stock_qty": 10,
       "stock_unit": "packets",
-      "low_stock_threshold": 3
+      "low_stock_threshold": 3,
+      "fulfilment": "distributor",
+      "note_si": "අද ඇණවුම් කරන්න — බෙදාහැරීමේ වේලාවට ලැබේ. ගෙවීම තහවුරු කළ පසු ඇණවුම සකසයි.",
+      "note_en": "Order today — arrives in delivery window. Payment confirmed first."
     },
     {
       "item_en": "Toothpaste",
@@ -259,7 +287,10 @@
       "photo_url": "",
       "stock_qty": 12,
       "stock_unit": "tubes",
-      "low_stock_threshold": 3
+      "low_stock_threshold": 3,
+      "fulfilment": "distributor",
+      "note_si": "අද ඇණවුම් කරන්න — බෙදාහැරීමේ වේලාවට ලැබේ. ගෙවීම තහවුරු කළ පසු ඇණවුම සකසයි.",
+      "note_en": "Order today — arrives in delivery window. Payment confirmed first."
     },
     {
       "item_en": "Mystery Pack",
@@ -273,7 +304,8 @@
       "stock_unit": "packs",
       "low_stock_threshold": 2,
       "note_si": "වැසීමට පෙර ලබාගන්න",
-      "note_en": "Pickup before closing"
+      "note_en": "Pickup before closing",
+      "fulfilment": "in_shop"
     }
   ],
   "sample_stock": true,
@@ -287,5 +319,58 @@
     "bogo_item_en": "Milk tea",
     "bogo_buy": 1,
     "bogo_get": 1
-  }
+  },
+  "packing_options": [
+    {
+      "id": "own_bag",
+      "label_si": "ඔබේම බෑගය ගෙනෙන්න",
+      "label_en": "Bring your own bag",
+      "price_rs": 0,
+      "eco": true,
+      "recommended": true
+    },
+    {
+      "id": "reusable_bag",
+      "label_si": "නැවත භාවිතා කළ හැකි බෑගය",
+      "label_en": "Reusable bag",
+      "price_rs": 100,
+      "eco": true,
+      "recommended": true
+    },
+    {
+      "id": "cardboard_box",
+      "label_si": "කාඩ්බෝඩ් පෙට්ටිය",
+      "label_en": "Cardboard box",
+      "price_rs": 50,
+      "eco": true,
+      "recommended": true
+    },
+    {
+      "id": "paper_bag",
+      "label_si": "කඩදාසි බෑගය",
+      "label_en": "Paper bag",
+      "price_rs": 30,
+      "eco": true,
+      "recommended": false
+    },
+    {
+      "id": "polythene_bag",
+      "label_si": "එක් වරක් භාවිතා කරන පොලිතින් බෑගය",
+      "label_en": "One-time polythene bag",
+      "price_rs": 20,
+      "eco": false,
+      "recommended": false
+    }
+  ],
+  "delivery": {
+    "free_above_rs": 2500,
+    "fee_rs": 200,
+    "windows": [
+      "10:30-11:30",
+      "15:00-16:00"
+    ],
+    "cutoff_note_si": "එක් ගමනකින් සියලු බෙදාහැරීම් — කඩේ කාර්යබහුල නොවන වේලාවන්හි",
+    "cutoff_note_en": "Single trip for all deliveries, outside peak times. Order before the window cutoff."
+  },
+  "transparent_pricing": true
 }
